@@ -3,3 +3,4 @@
 - second commit
 - new commit
 - conflict -1
+- conflict 2
